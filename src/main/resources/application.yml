@@ -1,0 +1,12 @@
+spring:
+  redis:
+    host: redis
+    port: 6379
+
+server:
+  port: 8080
+
+rate:
+  limit:
+    capacity: 10
+    refill-rate: 1
